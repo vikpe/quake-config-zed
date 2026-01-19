@@ -1,0 +1,4 @@
+name = "Quake Config"
+grammar = "quake_config"
+path_suffixes = ["cfg"]
+line_comments = ["// "]

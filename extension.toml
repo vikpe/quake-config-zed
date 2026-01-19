@@ -1,0 +1,16 @@
+id = "quake-config"
+name = "Quake Config"
+description = "Quake Config support"
+version = "0.1.0"
+schema_version = 1
+authors = ["Viktor Persson"]
+# repository = "https://github.com/vikpe/quake-config-zed"
+repository = "file:///home/vikpe/dev/quake-config-zed"
+rev = "local"
+
+[grammars.quake_config]
+# repository = "https://github.com/vikpe/tree-sitter-quake-config"
+# rev = "f4f8046d5f4b6f5ea58bba2a9bc0a814a42e9e8b"
+
+repository = "file:///home/vikpe/dev/tree-sitter-quake-config"
+rev = "26c08c7cb0fb7caf8069a1f2cd679780f81b76fb"
